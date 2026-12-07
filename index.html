@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><i class="fa-solid fa-utensils"></i> What's For Dinner</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mediaquery.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar md:navbar-expand">
+        <div class="container pt-3">
+          <div class="logo d-flex align-items-center column-gap-5">
+            <div class="logo-icon p-4 rounded-circle">
+              <i class="fa-solid fa-utensils fs-lg fg-white"></i>
+            </div>
+            <div class="logo-title d-flex flex-column">
+              <span class="fs-xl fg-black fw-bold">What's For Dinner</span>
+              <span class="fs-sm fg-4">Your daily meal inspiration</span>
+            </div>
+          </div>
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarDrawer"
+            aria-controls="navbarDrawer"
+            aria-label="Toggle navigation"
+          >
+            <span
+              class="navbar-toggler-icon d-inline-block"
+              aria-hidden="true"
+            ></span>
+          </button>
+          <div
+            class="collapse drawer-end w-100"
+            id="navbarDrawer"
+            aria-labelledby="navbarDrawerLabel"
+          >
+            <div class="drawer-header"></div>
+            <div class="drawer-body mb-2 md:mb-0">
+              <ul class="nav navbar-nav md:ms-auto fs-lg">
+                <li class="nav-item">
+                  <a class="nav-link active fg-3" aria-current="page" href="#"
+                    ><i class="fa-solid fa-bookmark"></i>
+                    <span class="text-capitalize md:d-none">saved recipes</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fg-3" href="#"
+                    ><i class="fa-solid fa-clock-rotate-left"></i>
+                    <span class="md:d-none">Recent</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fg-3" href="#"
+                    ><i class="fa-solid fa-gear"></i>
+                    <span class="text-capitalize md:d-none">settings</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#"
+                    ><span class="avatar">
+                      <img
+                        class="avatar-img"
+                        src="images/avatar.jpg"
+                        alt="mdo"
+                      />
+                    </span>
+                    <span class="md:d-none">Profile</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero pt-9 vh-100">
+        <div class="container">
+          <div class="row">
+            <div class="item d-flex rounded-9 gap-9 " id="item">
+             <!--  <div class="card-image position-relative">
+                <span
+                  class="bg-white d-flex gap-2 align-items-center position-absolute rounded-pill ms-5 mt-5 py-3 px-5 fs-sm"
+                  ><i class="fa-solid fa-star"></i>
+                  <span class="fg-dark" id="rate">4.5</span>
+                  <span class="fg-4" id="views">(324 reviews)</span>
+                </span>
+                <div
+                  class="w-75 d-flex justify-content-around gap-9 bg-white rounded-5 p-5 mb-5 position-absolute bottom-0 start-50 translate-middle-x"
+                >
+                  <div class="d-flex flex-column align-items-center">
+                    <i class="fa-solid fa-clock"></i>
+                    <span class="fs-sm fg-3">Prep Time</span>
+                    <span class="fs-xs fw-bold" id="prep-time">15 min</span>
+                  </div>
+                  <div class="d-flex flex-column align-items-center">
+                    <i class="fa-solid fa-fire-burner"></i>
+                    <span class="fs-sm fg-3">Cook Time</span>
+                    <span class="fs-xs fw-bold" id="cook-time">15 min</span>
+                  </div>
+                  <div class="d-flex flex-column align-items-center">
+                    <i class="fa-solid fa-users"></i>
+                    <span class="fs-sm fg-3">Servings</span>
+                    <span class="fs-xs fw-bold" id="serving">4 people</span>
+                  </div>
+                </div>
+                <img
+                  src="images/recipes/images1.jfif"
+                  class="image-card d-block"
+                  alt="burger"
+                  id="image-of-recipe"
+                />
+              </div>
+              <div class="card-desc flex-grow-1 p-9">
+                <div class="card-desc-title">
+                  <div class="state-and-country d-flex gap-5">
+                    <span
+                      id="state"
+                      class="rounded-9 py-1 px-4 fw-semibold fs-sm"
+                      >Easy</span
+                    >
+                    <span
+                      id="country"
+                      class="rounded-9 py-1 px-4 fw-semibold fs-sm"
+                      >Egypt</span
+                    >
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <div>
+                      <h1 class="meal-name pt-3" id="meal-name">
+                        Greek Moussaka
+                      </h1>
+                      <p id="meal-description" class="fg-3">
+                        Traditional layered eggplant casserole with lamb
+                      </p>
+                    </div>
+                    <div class="d-flex gap-4 align-items-start">
+                      <span class="p-4 bookmark rounded-5">
+                        <i class="fa-solid fa-bookmark"></i>
+                      </span>
+                      <span class="share-nodes p-4 rounded-5">
+                        <i class="fa-solid fa-share-nodes"></i>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  id="extra-time"
+                  class="p-5 rounded-5 d-flex align-items-center column-gap-4"
+                >
+                  <i class="fa-solid fa-triangle-exclamation fs-xl pb-4"></i>
+                  <div class="desc">
+                    <p class="mb-0 fw-bold">Extended Preparation Time</p>
+                    <p class="mt-0 fw-semibold">
+                      This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!
+                    </p>
+                  </div>
+                </div>
+
+                <ul
+                  class="nav nav-pills mt-9 justify-content-around w-100"
+                  id="pills-tab"
+                  role="tablist"
+                >
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link active"
+                      id="pills-home-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#ingredients"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-home"
+                      aria-selected="true"
+                    >
+                      <i class="fa-solid fa-list-check"></i>
+                      <span>Ingredients</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-profile-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#instructions"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-profile"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-book-open"></i>
+                      <span>Instructions</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-contact-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nutrition"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-contact"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-chart-pie"></i>
+                      <span>Nutrition</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="pills-contact-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#tips"
+                      type="button"
+                      role="tab"
+                      aria-controls="pills-contact"
+                      aria-selected="false"
+                    >
+                      <i class="fa-solid fa-lightbulb"></i>
+                      <span>Chef's Tips</span>
+                    </button>
+                  </li>
+                </ul>
+                <div
+                  class="tab-content overflow-y-auto h-50 mt-5 rounded-9 p-5"
+                  id="pills-tabContent"
+                >
+                  <div
+                    class="tab-pane show active"
+                    id="ingredients"
+                    role="tabpanel"
+                    aria-labelledby="pills-home-tab"
+                    tabindex="0"
+                  >
+                    <ul class="ps-0 pt-3 ingre d-flex flex-column gap-3" id="ingre">
+                      <li class="d-flex gap-3 align-items-center">
+                        <span
+                          class="d-flex justify-content-center align-items-center fs-xs fw-bold p-2 fg-white rounded-circle"
+                          id="ingre-num"
+                          >1</span
+                        ><span id="ingre-desc">200g rice noodles</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane"
+                    id="instructions"
+                    role="tabpanel"
+                    aria-labelledby="pills-profile-tab"
+                    tabindex="0"
+                  >
+                    <ul class="ps-0 pt-3 instru d-flex flex-column gap-3">
+                      <li class="d-flex gap-3 align-items-center">
+                        <span
+                          class="d-flex justify-content-center align-items-center fs-lg fw-bold p-4 fg-white rounded-7"
+                          id="instru-num"
+                          >1</span
+                        ><span id="instru-desc"
+                          >Soak rice noodles in warm water for 30 minutes. Drain
+                          and set aside.</span
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane"
+                    id="nutrition"
+                    role="tabpanel"
+                    aria-labelledby="pills-contact-tab"
+                    tabindex="0"
+                  >
+                    <ul class="nutri d-flex flex-column gap-5 ps-0">
+                      <li>
+                        <div class="row">
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="calories d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-orange">
+                                <i class="fa-solid fa-fire dark-orange"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Calories</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="calories"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="Protein d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-blue">
+                                <i class="fa-solid fa-dumbbell dark-blue"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Protein</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="protein"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li>
+                        <div class="row">
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="calories d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-brown">
+                                <i class="fa-solid fa-wheat-awn dark-brown"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Carbohydrates</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="Carbohydrates"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="Protein d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-red">
+                                <i class="fa-solid fa-droplet dark-red"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Fat</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="Fat"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+
+                      <li>
+                        <div class="row">
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="calories d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-green">
+                                <i class="fa-solid fa-seedling dark-green"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Fiber</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="Fiber"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                          <div
+                            class="lg:col-6 type off-white p-5 rounded-7 d-flex justify-content-between align-items-center"
+                          >
+                            <div
+                              class="Protein d-flex justify-content-between align-items-center gap-3"
+                            >
+                              <span class="p-3 rounded-5 light-pink">
+                                <i class="fa-solid fa-cube dark-pink"></i>
+                              </span>
+                              <span class="fg-2 fw-semibold">Sodium</span>
+                            </div>
+                            <div class="num">
+                              <span class="fw-bold fs-lg" id="Sodium"
+                                >540 kcal
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane"
+                    id="tips"
+                    role="tabpanel"
+                    aria-labelledby="pills-tips-tab"
+                    tabindex="0"
+                  >
+                    <ul class="tips ps-0">
+                      <li class="d-flex align-items-center gap-3 p-6 rounded-7">
+                        <span
+                          class="rounded-circle d-flex justify-content-center align-items-center"
+                        >
+                          <i class="fa-solid fa-check fg-white fs-xs"></i>
+                        </span>
+                        <span id="tip">Don't oversoak noodles or they'll be mushy </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="buttons">
+                  <button
+                    onclick="change()"
+                    id="click"
+                    type="button"
+                    class="btn-solid btn-styled theme-primary py-5 px-9 rounded-9 d-flex align-items-center gap-4"
+                  >
+                    <i class="fa-solid fa-rotate"></i>
+                    <span class="text-capitalize">try another recipe</span>
+                  </button>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js" type="module"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

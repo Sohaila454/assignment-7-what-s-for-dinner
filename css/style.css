@@ -1,0 +1,222 @@
+/* *start general*/
+body{
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+a{
+    text-decoration: none;
+}
+button{
+    cursor: pointer;
+}
+li{
+    list-style: none;
+}
+/* *end general*/
+
+/* *start navbar */
+nav{
+    box-shadow: 1px 2px 4px #FFEDD4;
+}
+nav .logo-icon{
+    background-color: #FF5604;
+
+}
+nav .nav-link .avatar{
+    background-color: #ffb86a;
+    padding: 2px;
+}
+nav a:hover{
+    color:#F54900;
+}
+nav a{
+    transition: color 0.2s ease;
+}
+.btn-icon:hover{
+    background-color: transparent;
+}
+
+.btn-icon:hover .navbar-toggler-icon{
+ background-color: #F54900;
+}
+main{
+    background-color: #FFFBEA;
+}
+/* *end navbar */
+
+
+/* *start card*/
+.image-card{
+   object-fit: cover;
+   width: 100%;
+   height: 100%;
+}
+
+.item{
+ border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+    height: 700px;
+    background-color: white;
+    
+}
+.card-image{
+    width: 40%;
+    overflow: hidden;
+     border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+   
+}
+.item .fa-star{
+    color: #FDC700;
+}
+.item .fa-clock{
+    color:#FF6900;
+}
+.item .fa-fire-burner{
+    color: #FB2C36;
+}
+.item .fa-users{
+    color: #2B7FFF;
+}
+.item .card-desc{
+    background-color: white;
+}
+.item .card-desc #state{
+    background-color: #DBFCE7;
+    color: #008236;
+}
+.item .card-desc #country{
+    background-color: #DBEAFE;
+    color: #1447E6;
+}
+.item .bookmark ,.item .share-nodes{
+    background-color: #FFEDD4;
+    color: #F54900;
+    transition:background-color 0.2s ease;
+    cursor: pointer;
+}
+.item .bookmark:hover ,.item .share-nodes:hover{
+    background-color: #FFD6A7;
+}
+.item #extra-time{
+    background-color: #FEF2F2;
+    border-left-color:#FB2C36 ;
+    border-left-width: 5px;
+    border-left-style: solid;
+
+}
+.item #extra-time .fa-triangle-exclamation{
+    color: #FB2C36;
+}
+.item .desc p:first-child{
+    color: #9F0727;
+}
+.item .desc p:last-child{
+    color: #E7000B;
+}
+.nav-pills {
+    background-color: transparent;
+    border-bottom: 1px solid #dddada;
+    border-radius: 0;
+}
+.nav-pills .nav-link{
+    margin-bottom: 20px;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+}
+.nav-pills .nav-link:hover{
+    background-color: transparent;
+}
+.nav-pills .nav-link.active{
+    background-color: transparent;
+    color: #F65300;
+    border-bottom: 3px solid #F65300;
+    border-radius: 0;
+}
+#ingredients{
+    background-color: #FEF2F2;
+}
+ul.ingre li span:first-child,ul.instru li span:first-child{
+    background-color: #FF6900;
+}
+ul.ingre li span:first-child{
+ width: 23px;
+    height: 23px;
+}
+ul.instru li span:first-child{
+    width: 40px;
+    height: 40px;
+}
+.off-white{
+    background-color: #F9FAFB;
+}
+.light-orange{
+    background-color: #FFEDD4;
+}
+.dark-orange{
+    color: #F54900;
+}
+.light-blue{
+    background-color: #DBEAFE;
+}
+.dark-blue{
+    color: #155DFC;
+}
+.light-brown{
+    background-color: #FEF9C2;
+}
+.dark-brown{
+    color: #D08700;
+}
+.light-red{
+    background-color: #FFE2E2;
+}
+.dark-red{
+    color: #E7000B;
+}
+.light-green{
+    background-color: #DBFCE7;
+}
+.dark-green{
+    color: #00A63E;
+}
+.light-pink{
+    background-color: #FCE7F3;
+}
+.dark-pink{
+    color: #E60076;
+}
+ul.tips li span:first-child{
+    background-color: #E17100;
+    width: 25px;
+    height: 25px;
+}
+ul.tips li{
+    background-color: #FFFBEB;
+    border-left: 4px solid #E17100;
+}
+.item .buttons button{
+    background-image:linear-gradient( to right,#FF6400 10%,#FB3035 80%) ;
+    border: none;
+    transition: transform 0.3s ease,background-image 0.3s ease;
+}
+.item .buttons button:hover{
+    transform: scale(1.1);
+     background-image:linear-gradient( to right,#db5d08 10%,#d81316 80%) ;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #FFDBD2;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #77191e;
+}
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+/* *end card*/
+
